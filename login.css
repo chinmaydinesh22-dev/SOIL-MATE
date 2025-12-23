@@ -1,0 +1,475 @@
+
+.animate {
+    -webkit-transition: all 0.3s linear;
+    transition: all 0.3s linear;
+  }
+  .text-center {
+    text-align: center;
+  }
+  .pull-left {
+    float: left;
+  }
+  .pull-right {
+    float: right;
+  }
+  .clearfix:after {
+    visibility: hidden;
+    display: block;
+    font-size: 0;
+    content: " ";
+    clear: both;
+    height: 0;
+  }
+  .clearfix {
+    display: inline-block;
+  }
+  /* start commented backslash hack \*/
+  * html .clearfix {
+    height: 1%;
+  }
+  .clearfix {
+    display: block;
+  }
+  /* close commented backslash hack */
+  a {
+    color: #5C870C;
+  }
+  a:hover,
+  a:focus {
+    color: #00755d;
+    -webkit-transition: all 0.3s linear;
+    transition: all 0.3s linear;
+  }
+  .text-primary {
+    color: #5C870C;
+  }
+  input:-webkit-autofill {
+    -webkit-box-shadow: 0 0 0 1000px white inset !important;
+  }
+  .logo h1 {
+    color: #5C870C;
+    margin-bottom: -12px;
+  }
+  input[type="checkbox"] {
+    width: auto;
+  }
+  .button1 {
+    cursor: pointer;
+    background: #5C870C;
+    width: 100%;
+    border: 0;
+    padding: 10px 15px;
+    color: #fff;
+    font-size: 20px;
+    -webkit-transition: 0.3s linear;
+    transition: 0.3s linear;
+  }
+  span.validate-tooltip {
+    background: #D91717;
+    width: 100%;
+    display: block;
+    padding: 5px;
+    color: #fff;
+    box-sizing: border-box;
+    font-size: 14px;
+    margin-top: -28px;
+    -webkit-transition: all 0.3s ease-in-out;
+    transition: all 0.3s ease-in-out;
+    -webkit-animation: tooltipanimation 0.3s 1;
+    animation: tooltipanimation 0.3s 1;
+  }
+  .input-group {
+    position: relative;
+    margin-bottom: 20px;
+  }
+  
+  .input-group label {
+    position: absolute;
+    top: 9px;
+    left: 10px;
+    font-size: 16px;
+    color: #cdcdcd;
+    font-weight: normal;
+    padding: 2px 5px;
+    z-index: 5;
+    -webkit-transition: all 0.3s linear;
+    transition: all 0.3s linear;
+  }
+  .input-group input {
+    outline: none;
+    display: block;
+    width: 100%;
+    height: 40px;
+    position: relative;
+    z-index: 3;
+    border: 1px solid #d9d9d9;
+    padding: 10px 10px;
+    background: #ffffff;
+    box-sizing: border-box;
+    /* font-wieght: 400; */
+    -webkit-transition: 0.3s ease;
+    transition: 0.3s ease;
+  }
+  .input-group .lighting {
+    background: #5C870C;
+    width: 0;
+    height: 2px;
+    display: inline-block;
+    position: absolute;
+    top: 40px;
+    left: 0;
+    -webkit-transition: all 0.3s linear;
+    transition: all 0.3s linear;
+  }
+  .input-group.focused .lighting {
+    width: 100%;
+  }
+  .input-group.focused label {
+    background: #fff;
+    font-size: 12px;
+    top: -8px;
+    left: 5px;
+    color: #5C870C;
+  }
+  .input-group span.validate-tooltip {
+    margin-top: 0;
+  }
+  .wrapper {
+    width: 500px;
+    background: #fff;
+    margin: 20px auto;
+    min-height: 200px;
+    border: 1px solid #f3f3f3;
+  }
+  .wrapper .inner-warpper {
+    padding: 50px 30px 60px;
+    box-shadow: 1px 1.732px 10px 0px rgba(0, 0, 0, 0.063);
+  }
+  .wrapper .title {
+    margin-top: 0;
+  }
+  .wrapper .supporter {
+    margin-top: 10px;
+    font-size: 14px;
+    color: #8E8E8E;
+    cursor: pointer;
+  }
+  .wrapper .remember-me {
+    cursor: pointer;
+  }
+  .wrapper input[type="checkbox"] {
+    float: left;
+    margin-right: 5px;
+    margin-top: 2px;
+    cursor: pointer;
+  }
+  .wrapper label[for="rememberMe"] {
+    cursor: pointer;
+  }
+  .wrapper .signup-wrapper {
+    padding: 10px;
+    font-size: 14px;
+    background: #EBEAEA;
+  }
+  .wrapper .signup-wrapper a {
+    text-decoration: none;
+    color: #7F7F7F;
+  }
+  .wrapper .signup-wrapper a:hover {
+    text-decoration: underline;
+  }
+  .wrapper1 {
+    width: 90%;
+    background: #fff;
+    padding: 20px;
+    margin: 20px auto;
+    min-height: 200px;
+    border: 1px solid #f3f3f3;
+  }
+  .wrapper1 .inner-warpper {
+    padding: 50px 30px 60px;
+    box-shadow: 1px 1.732px 10px 0px rgba(0, 0, 0, 0.063);
+  }
+  .wrapper1 .title {
+    margin-top: 0;
+  }
+  .wrapper1 .supporter {
+    margin-top: 10px;
+    font-size: 14px;
+    color: #8E8E8E;
+    cursor: pointer;
+  }
+  .wrapper1 .remember-me {
+    cursor: pointer;
+  }
+  .wrapper1 input[type="checkbox"] {
+    float: left;
+    margin-right: 5px;
+    margin-top: 2px;
+    cursor: pointer;
+  }
+  .wrapper1 label[for="rememberMe"] {
+    cursor: pointer;
+  }
+  .wrapper1 .signup-wrapper1 {
+    padding: 10px;
+    font-size: 14px;
+    background: #EBEAEA;
+  }
+  .wrapper1 .signup-wrapper1 a {
+    text-decoration: none;
+    color: #7F7F7F;
+  }
+  .wrapper1 .signup-wrapper1 a:hover {
+    text-decoration: underline;
+  }
+  @-webkit-keyframes tooltipanimation {
+    from {
+      margin-top: -28px;
+    }
+    to {
+      margin-top: 0;
+    }
+  }
+  @keyframes tooltipanimation {
+    from {
+      margin-top: -28px;
+    }
+    to {
+      margin-top: 0;
+    }
+  }
+  .direction {
+    width: 200px;
+    position: fixed;
+    top: 120px;
+    left: 20px;
+    font-size: 14px;
+    line-height: 1.2;
+    text-align: center;
+    background: #9365B8;
+    padding: 10px;
+    color: #fff;
+  }
+  @media (max-width: 480px) {
+    .direction {
+      position: static;
+    }
+  }
+  .input-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px; /* Adjust as needed */
+  }
+  
+  .input-group {
+    flex: 1 1 calc(33.333% - 15px); /* 3 fields per row with some space between */
+    box-sizing: border-box;
+  }
+  
+  .form-control1 {
+    width: 100%;
+  }
+  .delivery-zone-select {
+    width: 100%;
+    padding: 10px; /* Adjust padding as needed */
+    border: 1px solid #ccc; /* Adjust border color */
+    border-radius: 4px; /* Round the corners */
+    background-color: #fff; /* Background color */
+    font-size: 16px; /* Font size */
+  }
+  
+  /* Optional: Add a custom arrow for the select dropdown */
+  .delivery-zone-select::-ms-expand {
+    display: none; /* Remove default arrow in Internet Explorer */
+  }
+  
+  .delivery-zone-select {
+    appearance: none; /* Remove default arrow in modern browsers */
+  }
+  
+  /* Styling for the select container to add custom arrow */
+  .input-group::after {
+    content: '\f078'; /* Font Awesome down arrow icon */
+    font-family: 'FontAwesome';
+    position: absolute;
+    right: 10px; /* Positioning the arrow */
+    top: 50%;
+    transform: translateY(-50%);
+    pointer-events: none; /* Allow clicks to pass through to the select */
+  }
+  @media only screen and (max-width: 768px) {
+    .input-row .registerinput {
+width:100% !important;
+margin-bottom: 15px;
+    }
+    .input-row {
+      display: block;
+      width: 100%;
+    }
+  
+  
+    .button1 {
+      width: 100%;
+    }
+  
+    .signup-wrapper1 {
+      margin-top: 20px;
+    }
+  }
+  
+  @media only screen and (max-width: 480px) {
+    .inner-wrapper1 {
+      width: 100%;
+    }
+  
+    .title {
+      font-size: 1.2rem;
+    }
+  
+    .button1 {
+      width: 90%;
+      font-size: 1rem;
+    }
+  }
+  
+  
+  .wrapper {
+    background-color: rgba(255, 255, 255, 0.9);
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.2);
+    width: 300px;
+  }
+  
+  .inner-wrapper {
+    text-align: center;
+  }
+  
+  .title {
+    font-size: 1.5rem;
+    color: #333;
+    margin-bottom: 20px;
+  }
+  
+  .button1 {
+    background-color: #28a745;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    width: 100%;
+    margin-top: 10px;
+  }
+  
+  .button1:hover {
+    background-color: #218838;
+  }
+  
+  .forgot {
+    color: #007bff;
+    cursor: pointer;
+  }
+  
+  .forgot:hover {
+    text-decoration: underline;
+  }
+  /* General body and layout */
+body, html {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  font-family: "Arial", sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: url('https://cff2.earth.com/uploads/2018/12/24152859/Why-the-agricultural-tech-revolution-needs-responsible-innovation.jpg') no-repeat center center fixed;
+  background-size: cover;
+  height: 100vh;
+  overflow: hidden;
+}
+
+/* Login Card Styling */
+.login-card {
+  background: rgba(255, 255, 255, 0.9); /* Lighter and more opaque background */
+  border-radius: 15px;
+  padding: 30px;
+  box-shadow: 0 8px 15px rgba(0, 0, 0, 0.3); /* Increased shadow for more emphasis */
+  text-align: center;
+  width: 400px;
+  backdrop-filter: blur(10px);
+}
+
+/* App Title */
+.app-title {
+  font-size: 2.5rem;
+  color: #388e3c; /* Keep the green color for the app title */
+  font-weight: bold;
+  margin-bottom: 10px;
+  text-transform: uppercase;
+}
+
+/* Login Subtitle */
+.login-subtitle {
+  font-size: 1.2rem;
+  color: #555; /* Darker subtitle for better visibility */
+  margin-bottom: 20px;
+  font-style: italic;
+}
+
+/* Input Field Styling */
+.input-container {
+  display: flex;
+  align-items: center;
+  margin-bottom: 15px;
+  background: #f9f9f9;
+  padding: 10px;
+  border-radius: 10px;
+  border: 1px solid #ddd;
+}
+
+.input-container input {
+  border: none;
+  outline: none;
+  flex: 1;
+  padding: 5px;
+  font-size: 1rem;
+  background: transparent;
+}
+
+.input-icon {
+  color: #388e3c;
+  margin-right: 10px;
+  font-size: 1.2rem;
+}
+
+/* Forgot Password Link */
+.forgot-password a {
+  color: #388e3c;
+  font-size: 0.9rem;
+  text-decoration: none;
+  margin-top: 10px;
+}
+
+.forgot-password a:hover {
+  text-decoration: underline;
+}
+
+/* Login Button */
+.login-button {
+  background: linear-gradient(45deg, #81c784, #388e3c);
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 25px;
+  font-size: 1rem;
+  cursor: pointer;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+  transition: 0.3s;
+}
+
+.login-button:hover {
+  background: linear-gradient(45deg, #388e3c, #2e7d32);
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.3);
+}
